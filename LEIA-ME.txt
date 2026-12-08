@@ -1,0 +1,18 @@
+LA GANACHE — PRÉVIA DA HOME
+
+1. Extraia esta pasta.
+2. Abra a pasta no VS Code.
+3. Abra index.html no navegador ou pela extensão Live Server.
+
+index.html: conteúdo e estrutura.
+style.css: cores, tipografia, layout e responsividade.
+script.js: menu para celular e interação do botão de encomenda.
+
+As fotos ilustrativas carregam do Unsplash e precisam de internet.
+A apresentação do cliente Rafael Mendes faz parte do projeto fictício.
+Todos os links de navegação levam a seções da própria home.
+O botão de encomenda apresenta um aviso de prévia; não envia pedidos.
+
+MySQL não é necessário nesta tela estática. Na próxima etapa, um backend
+(por exemplo, Node.js ou PHP) poderá consultar o MySQL e fornecer dados
+ao site. Nunca coloque senha do banco no JavaScript do navegador.
